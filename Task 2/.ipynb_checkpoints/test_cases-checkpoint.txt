@@ -1,0 +1,79 @@
+
+STUDENT GRADE CALCULATOR - TEST CASES
+
+Test Case 1: Grade A
+Input:
+Name: Priya
+Marks: 95
+Expected Output:
+Grade: A
+
+Test Case 2: Grade B
+Input:
+Name: Rahul
+Marks: 85
+Expected Output:
+Grade: B
+
+Test Case 3: Grade C
+Input:
+Name: Aman
+Marks: 75
+Expected Output:
+Grade: C
+
+Test Case 4: Grade D
+Input:
+Name: Riya
+Marks: 65
+Expected Output:
+Grade: D
+
+Test Case 5: Grade F
+Input:
+Name: Karan
+Marks: 45
+Expected Output:
+Grade: F
+
+Test Case 6: Minimum Valid Marks
+Input:
+Name: Alex
+Marks: 0
+Expected Output:
+Grade: F
+
+Test Case 7: Maximum Valid Marks
+Input:
+Name: Sam
+Marks: 100
+Expected Output:
+Grade: A
+
+Test Case 8: Decimal Marks
+Input:
+Name: John
+Marks: 89.5
+Expected Output:
+Grade: B
+
+Test Case 9: Negative Marks
+Input:
+Name: David
+Marks: -10
+Expected Output:
+Invalid input. Ask user to enter marks between 0 and 100.
+
+Test Case 10: Marks Above 100
+Input:
+Name: Emma
+Marks: 110
+Expected Output:
+Invalid input. Ask user to enter marks between 0 and 100.
+
+Test Case 11: Non-numeric Input
+Input:
+Name: Peter
+Marks: abc
+Expected Output:
+Invalid input. Ask user to enter a valid number.
