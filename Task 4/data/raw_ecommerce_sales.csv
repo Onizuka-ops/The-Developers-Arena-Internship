@@ -1,0 +1,503 @@
+order_id,order_date,category,region,quantity,unit_price
+ORD-1000,2026-04-13,Home & Kitchen,North,5,240.8
+ORD-1001,2026-12-15,Electronics,North,1,1025.82
+ORD-1002,2026-09-28,Home & Kitchen,South,5,258.87
+ORD-1003,2026-04-17,Sports,North,5,173.4
+ORD-1004,2026-03-13,Home & Kitchen,South,3,200.95
+ORD-1005,2026-07-08,Apparel,East,2,
+ORD-1006,2026-01-21,Home & Kitchen,South,1,43.62
+ORD-1007,2026-04-13,Apparel,South,3,130.5
+ORD-1008,2026-05-02,Apparel,East,2,94.0
+ORD-1009,2026-08-03,Sports,North,2,180.32
+ORD-1010,2026-11-27,Apparel,South,4,105.0
+ORD-1011,2026-03-29,Sports,South,1,47.88
+ORD-1012,2026-04-10,,East,2,49.41
+ORD-1013,2026-12-26,Electronics,North,3,930.18
+ORD-1014,2026-06-01,Electronics,South,4,477.15
+ORD-1015,2026-05-11,Electronics,East,1,286.44
+ORD-1016,2026-05-30,Electronics,South,5,528.02
+ORD-1017,2026-11-05,Electronics,West,3,233.94
+ORD-1018,2026-09-15,Home & Kitchen,East,2,189.22
+ORD-1019,2026-12-10,Electronics,North,2,463.4
+ORD-1020,2026-10-21,Apparel,North,3,-45.0
+ORD-1021,2026-07-11,Beauty & Health,North,2,39.83
+ORD-1022,2026-10-04,Electronics,North,4,497.83
+ORD-1023,2026-06-10,Beauty & Health,South,1,15.93
+ORD-1024,2026-11-10,Electronics,South,4,243.18
+ORD-1025,2026-01-22,Electronics,North,2,445.77
+ORD-1026,2026-09-10,Home & Kitchen,North,5,162.18
+ORD-1027,2026-08-24,Home & Kitchen,North,1,194.01
+ORD-1028,2026-12-11,Beauty & Health,South,1,51.75
+ORD-1029,2026-02-18,Home & Kitchen,North,3,219.17
+ORD-1030,2026-02-28,Beauty & Health,North,3,83.81
+ORD-1031,2026-06-19,Electronics,West,5,767.28
+ORD-1032,2026-07-07,Electronics,West,1,152.88
+ORD-1033,2026-09-28,Beauty & Health,North,5,53.44
+ORD-1034,2026-07-09,Beauty & Health,East,3,23.39
+ORD-1035,2026-06-24,Sports,North,3,72.2
+ORD-1036,2026-02-20,Apparel,West,1,138.4
+ORD-1037,2026-12-30,Apparel,East,4,50.09
+ORD-1038,2026-02-24,Beauty & Health,East,2,54.91
+ORD-1039,2026-09-01,Apparel,North,3,94.18
+ORD-1040,2026-11-16,Sports,West,3,218.67
+ORD-1041,2026-05-11,Beauty & Health,West,4,59.77
+ORD-1042,2026-11-03,Apparel,East,4,28.58
+ORD-1043,2026-05-15,Beauty & Health,North,5,41.12
+ORD-1044,2026-01-21,Beauty & Health,South,5,56.42
+ORD-1045,2026-11-25,Electronics,South,2,260.46
+ORD-1046,2026-06-16,Sports,West,2,93.37
+ORD-1047,2026-10-01,Apparel,South,1,23.98
+ORD-1048,2026-03-30,Beauty & Health,West,5,21.29
+ORD-1049,2026-11-12,Apparel,West,3,91.3
+ORD-1050,2026-01-14,Beauty & Health,West,5,25.62
+ORD-1051,2026-08-30,Apparel,South,3,88.1
+ORD-1052,2026-09-22,Electronics,West,4,692.26
+ORD-1053,2026-12-12,Sports,East,5,244.5
+ORD-1054,2026-02-22,Electronics,North,4,286.12
+ORD-1055,2026-12-06,Apparel,North,2,54.14
+ORD-1056,2026-04-02,Sports,West,2,45.39
+ORD-1057,2026-09-21,Sports,North,1,149.1
+ORD-1058,2026-02-04,Home & Kitchen,South,5,222.22
+ORD-1059,2026-07-25,Home & Kitchen,South,4,43.37
+ORD-1060,2026-03-22,Apparel,North,3,132.35
+ORD-1061,2026-02-19,Electronics,South,2,163.14
+ORD-1062,2026-12-26,Apparel,North,2,114.7
+ORD-1063,2026-01-02,Home & Kitchen,North,3,222.9
+ORD-1064,2026-02-23,Beauty & Health,North,4,84.68
+ORD-1065,2026-04-16,Beauty & Health,West,4,72.13
+ORD-1066,2026-09-17,Beauty & Health,North,5,79.14
+ORD-1067,2026-11-06,Electronics,West,5,542.35
+ORD-1068,2026-07-10,Apparel,North,1,117.78
+ORD-1069,2026-08-06,Electronics,North,2,186.5
+ORD-1070,2026-02-13,Apparel,North,5,127.38
+ORD-1071,2026-06-11,Apparel,South,4,85.71
+ORD-1072,2026-07-21,Beauty & Health,West,3,80.38
+ORD-1073,2026-09-27,Apparel,West,4,74.28
+ORD-1074,2026-12-17,Electronics,North,2,883.13
+ORD-1075,2026-10-31,Electronics,North,4,556.91
+ORD-1076,2026-09-28,Beauty & Health,South,1,73.53
+ORD-1077,2026-08-03,Home & Kitchen,South,2,56.63
+ORD-1078,2026-09-09,Electronics,South,3,170.09
+ORD-1079,2026-07-09,Electronics,West,1,325.1
+ORD-1080,2026-10-23,Home & Kitchen,West,2,77.28
+ORD-1081,2026-08-01,Electronics,West,3,843.58
+ORD-1082,2026-07-27,Beauty & Health,North,1,32.54
+ORD-1083,2026-08-25,Home & Kitchen,West,1,293.6
+ORD-1084,2026-12-04,Electronics,East,2,539.49
+ORD-1085,2026-02-22,Electronics,East,5,271.16
+ORD-1086,2026-10-07,Sports,South,1,178.99
+ORD-1087,2026-08-05,Apparel,West,1,99.04
+ORD-1088,2026-09-09,Apparel,East,3,79.78
+ORD-1089,2026-07-07,Beauty & Health,South,4,59.43
+ORD-1090,2026-02-10,Sports,West,2,165.24
+ORD-1091,2026-06-06,Sports,North,2,69.55
+ORD-1092,2026-01-15,Beauty & Health,East,5,94.71
+ORD-1093,2026-10-28,Apparel,North,5,136.98
+ORD-1094,2026-03-06,Electronics,West,2,659.77
+ORD-1095,2026-12-11,Beauty & Health,East,5,41.8
+ORD-1096,2026-11-23,Home & Kitchen,West,3,290.6
+ORD-1097,2026-01-09,Apparel,North,2,28.66
+ORD-1098,2026-12-10,Sports,East,5,41.82
+ORD-1099,2026-05-09,Electronics,North,2,333.88
+ORD-1100,2026-05-16,Apparel,West,4,75.51
+ORD-1101,2026-03-04,Electronics,West,1,840.67
+ORD-1102,2026-05-19,Apparel,North,2,107.26
+ORD-1103,2026-03-22,Electronics,East,1,736.45
+ORD-1104,2026-06-12,Electronics,North,5,473.16
+ORD-1105,2026-10-16,Electronics,West,1,407.13
+ORD-1106,2026-09-18,Home & Kitchen,North,2,133.33
+ORD-1107,2026-08-19,Home & Kitchen,West,4,296.73
+ORD-1108,2026-02-10,Home & Kitchen,North,5,45.63
+ORD-1109,2026-01-28,Sports,East,2,194.07
+ORD-1110,2026-05-15,Apparel,East,5,89.44
+ORD-1111,2026-07-20,Electronics,North,3,484.05
+ORD-1112,2026-11-24,Beauty & Health,North,1,98.58
+ORD-1113,2026-09-25,Electronics,East,3,523.94
+ORD-1114,2026-02-02,Sports,West,2,195.32
+ORD-1115,2026-02-17,Electronics,East,4,867.58
+ORD-1116,2026-03-03,Sports,West,5,107.24
+ORD-1117,2026-08-04,Electronics,North,1,349.77
+ORD-1118,2026-10-20,Beauty & Health,North,5,62.39
+ORD-1119,2026-04-09,Apparel,West,2,129.48
+ORD-1120,2026-06-21,Sports,North,5,66.08
+ORD-1121,2026-12-26,Electronics,West,1,860.03
+ORD-1122,2026-08-02,Home & Kitchen,South,2,202.36
+ORD-1123,2026-02-04,Sports,East,5,167.96
+ORD-1124,2026-08-15,Apparel,South,4,35.79
+ORD-1125,2026-04-11,Home & Kitchen,West,2,224.69
+ORD-1126,2026-05-11,Home & Kitchen,East,2,275.89
+ORD-1127,2026-09-14,Apparel,West,4,41.56
+ORD-1128,2026-01-05,Home & Kitchen,East,3,97.95
+ORD-1129,2026-08-06,Home & Kitchen,East,1,292.42
+ORD-1130,2026-09-12,Sports,East,3,60.29
+ORD-1131,2026-12-25,Electronics,East,5,1119.34
+ORD-1132,2026-10-10,Electronics,West,4,528.59
+ORD-1133,2026-07-26,Sports,East,3,73.21
+ORD-1134,2026-01-15,Beauty & Health,East,2,84.66
+ORD-1135,2026-12-12,Apparel,South,5,99.14
+ORD-1136,2026-02-11,Home & Kitchen,North,5,171.43
+ORD-1137,2026-06-28,Electronics,North,3,418.16
+ORD-1138,2026-03-04,Electronics,South,3,612.15
+ORD-1139,2026-12-18,Apparel,South,4,53.49
+ORD-1140,2026-08-19,Apparel,West,1,66.93
+ORD-1141,2026-08-29,Home & Kitchen,West,3,291.89
+ORD-1142,2026-02-21,Electronics,West,3,334.25
+ORD-1143,2026-04-06,Sports,South,2,153.06
+ORD-1144,2026-08-10,Sports,South,5,88.41
+ORD-1145,2026-08-19,Home & Kitchen,East,1,239.97
+ORD-1146,2026-08-25,Apparel,West,2,35.7
+ORD-1147,2026-05-23,Apparel,West,4,136.38
+ORD-1148,2026-06-20,Beauty & Health,West,4,51.3
+ORD-1149,2026-01-29,Home & Kitchen,North,3,97.55
+ORD-1150,2026-02-05,Electronics,East,3,181.0
+ORD-1151,2026-01-13,Sports,West,4,58.1
+ORD-1152,2026-06-09,Beauty & Health,West,3,56.58
+ORD-1153,2026-11-23,Sports,West,1,122.47
+ORD-1154,2026-07-06,Home & Kitchen,North,3,254.65
+ORD-1155,2026-08-31,Home & Kitchen,North,5,149.19
+ORD-1156,2026-03-27,Apparel,South,3,49.85
+ORD-1157,2026-10-11,Sports,East,2,145.34
+ORD-1158,2026-03-07,Beauty & Health,South,1,71.54
+ORD-1159,2026-06-19,Electronics,East,2,258.64
+ORD-1160,2026-02-14,Electronics,North,2,259.12
+ORD-1161,2026-03-03,Apparel,West,5,24.4
+ORD-1162,2026-05-14,Beauty & Health,South,1,73.91
+ORD-1163,2026-10-11,Sports,West,1,154.44
+ORD-1164,2026-01-28,Electronics,South,1,513.94
+ORD-1165,2026-04-18,Home & Kitchen,North,1,258.71
+ORD-1166,2026-02-13,Apparel,North,1,116.68
+ORD-1167,2026-12-06,Sports,North,5,187.84
+ORD-1168,2026-10-13,Beauty & Health,South,3,84.46
+ORD-1169,2026-11-27,Beauty & Health,East,2,42.48
+ORD-1170,2026-05-08,Apparel,South,1,33.43
+ORD-1171,2026-12-14,Apparel,East,3,70.7
+ORD-1172,2026-08-19,Electronics,South,3,167.38
+ORD-1173,2026-07-09,Electronics,South,2,560.87
+ORD-1174,2026-08-13,Beauty & Health,North,5,89.93
+ORD-1175,2026-10-10,Beauty & Health,West,4,18.15
+ORD-1176,2026-05-01,Sports,West,4,48.81
+ORD-1177,2026-04-26,Sports,East,3,113.18
+ORD-1178,2026-08-21,Home & Kitchen,West,2,282.48
+ORD-1179,2026-09-16,Beauty & Health,South,4,40.29
+ORD-1180,2026-12-25,Sports,South,3,167.28
+ORD-1181,2026-07-17,Beauty & Health,North,5,18.33
+ORD-1182,2026-05-17,Electronics,North,4,243.12
+ORD-1183,2026-11-14,Apparel,West,3,186.84
+ORD-1184,2026-06-14,Electronics,East,3,921.05
+ORD-1185,2026-08-13,Sports,West,1,25.96
+ORD-1186,2026-11-03,Home & Kitchen,West,5,387.76
+ORD-1187,2026-08-22,Electronics,West,1,650.47
+ORD-1188,2026-06-21,Home & Kitchen,West,2,265.0
+ORD-1189,2026-06-01,Home & Kitchen,South,1,155.51
+ORD-1190,2026-11-11,Apparel,East,1,110.52
+ORD-1191,2026-06-09,Electronics,South,4,525.74
+ORD-1192,2026-04-06,Home & Kitchen,East,3,211.72
+ORD-1193,2026-08-21,Apparel,North,5,36.76
+ORD-1194,2026-06-29,Beauty & Health,West,1,17.4
+ORD-1195,2026-04-23,Apparel,South,5,56.95
+ORD-1196,2026-11-14,Beauty & Health,East,1,96.35
+ORD-1197,2026-02-21,Home & Kitchen,North,2,88.49
+ORD-1198,2026-09-25,Home & Kitchen,North,1,213.46
+ORD-1199,2026-10-22,Beauty & Health,West,4,92.59
+ORD-1200,2026-04-23,Apparel,East,3,31.27
+ORD-1201,2026-04-11,Electronics,South,2,678.26
+ORD-1202,2026-04-23,Electronics,West,1,488.31
+ORD-1203,2026-03-22,Beauty & Health,South,5,84.45
+ORD-1204,2026-07-06,Home & Kitchen,North,2,81.94
+ORD-1205,2026-04-23,Home & Kitchen,South,2,218.55
+ORD-1206,2026-01-02,Electronics,South,1,815.64
+ORD-1207,2026-05-10,Electronics,West,2,904.03
+ORD-1208,2026-08-08,Electronics,South,5,687.1
+ORD-1209,2026-02-23,Apparel,West,2,79.66
+ORD-1210,2026-12-09,Home & Kitchen,North,5,268.29
+ORD-1211,2026-08-12,Apparel,West,1,124.27
+ORD-1212,2026-08-13,Apparel,West,3,88.47
+ORD-1213,2026-05-06,Sports,East,2,30.93
+ORD-1214,2026-05-10,Apparel,South,3,131.71
+ORD-1215,2026-02-22,Apparel,North,5,102.74
+ORD-1216,2026-06-21,Beauty & Health,West,2,69.12
+ORD-1217,2026-08-06,Apparel,North,4,45.88
+ORD-1218,2026-06-09,Home & Kitchen,East,3,209.6
+ORD-1219,2026-07-17,Beauty & Health,South,2,46.51
+ORD-1220,2026-09-04,Sports,West,3,151.99
+ORD-1221,2026-11-20,Electronics,South,2,281.43
+ORD-1222,2026-07-22,Sports,East,1,153.28
+ORD-1223,2026-07-03,Apparel,East,3,139.93
+ORD-1224,2026-05-03,Electronics,North,4,160.02
+ORD-1225,2026-09-12,Apparel,West,4,137.26
+ORD-1226,2026-10-21,Sports,North,5,104.35
+ORD-1227,2026-10-07,Apparel,East,2,124.49
+ORD-1228,2026-11-21,Apparel,South,3,153.75
+ORD-1229,2026-04-08,Home & Kitchen,North,5,185.26
+ORD-1230,2026-07-17,Electronics,North,3,732.91
+ORD-1231,2026-08-28,Electronics,South,2,849.17
+ORD-1232,2026-05-24,Electronics,North,4,455.44
+ORD-1233,2026-04-07,Electronics,South,1,391.44
+ORD-1234,2026-07-20,Electronics,West,4,674.1
+ORD-1235,2026-05-04,Electronics,South,5,790.51
+ORD-1236,2026-07-06,Home & Kitchen,West,1,237.01
+ORD-1237,2026-11-22,Electronics,South,5,1055.96
+ORD-1238,2026-12-15,Apparel,East,2,97.56
+ORD-1239,2026-09-16,Beauty & Health,East,1,80.43
+ORD-1240,2026-05-28,Apparel,West,5,34.43
+ORD-1241,2026-09-09,Home & Kitchen,West,2,179.29
+ORD-1242,2026-12-12,Electronics,East,4,168.45
+ORD-1243,2026-05-27,Electronics,West,2,389.41
+ORD-1244,2026-05-28,Electronics,South,3,424.16
+ORD-1245,2026-12-18,Electronics,South,2,605.91
+ORD-1246,2026-07-18,Electronics,East,2,697.24
+ORD-1247,2026-11-04,Electronics,North,3,597.38
+ORD-1248,2026-05-08,Electronics,South,5,492.42
+ORD-1249,2026-02-08,Electronics,West,5,317.16
+ORD-1250,2026-12-04,Apparel,North,2,87.47
+ORD-1251,2026-12-26,Electronics,North,3,416.65
+ORD-1252,2026-05-09,Apparel,South,3,28.78
+ORD-1253,2026-09-24,Apparel,South,4,92.41
+ORD-1254,2026-05-31,Home & Kitchen,North,5,212.08
+ORD-1255,2026-10-25,Electronics,North,1,634.18
+ORD-1256,2026-04-09,Beauty & Health,East,5,52.08
+ORD-1257,2026-09-20,Home & Kitchen,West,5,135.64
+ORD-1258,2026-09-09,Electronics,East,4,836.57
+ORD-1259,2026-05-24,Beauty & Health,South,1,56.53
+ORD-1260,2026-12-12,Sports,East,4,159.89
+ORD-1261,2026-04-22,Electronics,East,1,141.28
+ORD-1262,2026-03-01,Electronics,East,2,403.24
+ORD-1263,2026-01-02,Beauty & Health,East,1,45.42
+ORD-1264,2026-10-31,Home & Kitchen,West,4,140.69
+ORD-1265,2026-09-11,Electronics,West,5,601.54
+ORD-1266,2026-05-20,Electronics,North,1,562.89
+ORD-1267,2026-02-06,Apparel,South,1,92.95
+ORD-1268,2026-06-09,Apparel,East,3,111.79
+ORD-1269,2026-01-09,Home & Kitchen,North,5,250.44
+ORD-1270,2026-08-21,Apparel,North,2,106.17
+ORD-1271,2026-04-09,Apparel,North,4,134.66
+ORD-1272,2026-05-27,Home & Kitchen,West,2,39.83
+ORD-1273,2026-10-31,Electronics,East,5,282.5
+ORD-1274,2026-07-27,Electronics,East,1,126.28
+ORD-1275,2026-05-11,Home & Kitchen,South,1,206.58
+ORD-1276,2026-06-01,Beauty & Health,East,5,86.84
+ORD-1277,2026-02-23,Apparel,East,1,49.22
+ORD-1278,2026-04-30,Apparel,North,1,131.24
+ORD-1279,2026-06-10,Electronics,South,1,170.02
+ORD-1280,2026-04-26,Apparel,East,4,132.13
+ORD-1281,2026-03-16,Apparel,West,4,62.19
+ORD-1282,2026-04-23,Electronics,East,3,204.18
+ORD-1283,2026-04-14,Electronics,North,2,523.27
+ORD-1284,2026-12-06,Apparel,West,5,68.59
+ORD-1285,2026-09-11,Electronics,North,5,356.44
+ORD-1286,2026-08-15,Apparel,East,5,56.87
+ORD-1287,2026-04-22,Electronics,West,3,786.51
+ORD-1288,2026-04-09,Apparel,South,4,84.7
+ORD-1289,2026-06-02,Electronics,South,3,378.39
+ORD-1290,2026-12-15,Beauty & Health,West,5,86.17
+ORD-1291,2026-12-04,Home & Kitchen,West,2,303.45
+ORD-1292,2026-07-13,Home & Kitchen,North,1,107.25
+ORD-1293,2026-11-06,Beauty & Health,West,4,64.91
+ORD-1294,2026-06-12,Apparel,North,4,34.63
+ORD-1295,2026-07-27,Electronics,East,3,270.35
+ORD-1296,2026-06-18,Apparel,North,4,101.73
+ORD-1297,2026-06-10,Home & Kitchen,West,5,83.08
+ORD-1298,2026-03-09,Home & Kitchen,West,5,174.17
+ORD-1299,2026-10-16,Apparel,East,3,105.09
+ORD-1300,2026-10-04,Electronics,West,5,208.71
+ORD-1301,2026-10-31,Electronics,West,2,590.87
+ORD-1302,2026-05-15,Apparel,South,3,50.79
+ORD-1303,2026-07-14,Home & Kitchen,South,2,290.18
+ORD-1304,2026-05-08,Home & Kitchen,East,1,163.14
+ORD-1305,2026-02-02,Apparel,North,2,116.72
+ORD-1306,2026-06-25,Sports,South,1,132.29
+ORD-1307,2026-01-22,Home & Kitchen,North,1,46.5
+ORD-1308,2026-08-26,Electronics,West,2,645.52
+ORD-1309,2026-06-07,Electronics,South,3,909.66
+ORD-1310,2026-02-07,Electronics,East,5,619.34
+ORD-1311,2026-08-18,Electronics,East,5,799.93
+ORD-1312,2026-12-31,Electronics,East,1,1152.75
+ORD-1313,2026-02-20,Electronics,South,1,309.31
+ORD-1314,2026-09-21,Electronics,North,3,296.0
+ORD-1315,2026-10-10,Electronics,West,4,627.11
+ORD-1316,2026-01-27,Beauty & Health,North,2,47.88
+ORD-1317,2026-08-14,Electronics,North,1,817.08
+ORD-1318,2026-10-04,Apparel,West,5,128.0
+ORD-1319,2026-10-13,Apparel,West,3,62.41
+ORD-1320,2026-04-07,Sports,South,2,71.19
+ORD-1321,2026-10-11,Electronics,South,3,767.84
+ORD-1322,2026-11-13,Apparel,South,2,71.52
+ORD-1323,2026-10-31,Sports,South,2,185.41
+ORD-1324,2026-05-27,Beauty & Health,South,1,48.9
+ORD-1325,2026-01-04,Beauty & Health,West,3,68.4
+ORD-1326,2026-02-04,Electronics,North,3,199.29
+ORD-1327,2026-07-11,Electronics,South,5,637.8
+ORD-1328,2026-02-18,Home & Kitchen,South,5,154.72
+ORD-1329,2026-01-17,Sports,North,1,139.39
+ORD-1330,2026-06-21,Home & Kitchen,South,1,79.52
+ORD-1331,2026-08-08,Home & Kitchen,North,4,230.27
+ORD-1332,2026-06-07,Electronics,North,5,836.12
+ORD-1333,2026-02-15,Beauty & Health,West,2,32.34
+ORD-1334,2026-01-06,Electronics,East,3,199.44
+ORD-1335,2026-04-09,Apparel,West,1,22.84
+ORD-1336,2026-08-21,Apparel,East,3,97.04
+ORD-1337,2026-02-06,Apparel,East,3,92.85
+ORD-1338,2026-10-07,Electronics,East,4,573.76
+ORD-1339,2026-12-15,Electronics,South,5,421.9
+ORD-1340,2026-10-29,Home & Kitchen,West,1,138.59
+ORD-1341,2026-06-30,Electronics,East,3,613.42
+ORD-1342,2026-04-05,Home & Kitchen,North,1,166.64
+ORD-1343,2026-04-09,Electronics,South,2,939.86
+ORD-1344,2026-07-07,Apparel,West,4,36.37
+ORD-1345,2026-04-26,Apparel,East,2,103.42
+ORD-1346,2026-07-10,Electronics,North,1,455.58
+ORD-1347,2026-09-10,Apparel,West,1,71.38
+ORD-1348,2026-06-10,Electronics,West,5,715.61
+ORD-1349,2026-09-13,Electronics,South,3,694.72
+ORD-1350,2026-11-19,Sports,West,3,294.69
+ORD-1351,2026-05-08,Apparel,South,2,35.41
+ORD-1352,2026-01-18,Beauty & Health,East,4,23.33
+ORD-1353,2026-10-08,Electronics,South,3,721.2
+ORD-1354,2026-08-11,Home & Kitchen,North,5,188.27
+ORD-1355,2026-02-23,Beauty & Health,South,2,36.93
+ORD-1356,2026-02-27,Home & Kitchen,North,2,56.05
+ORD-1357,2026-11-19,Apparel,South,5,40.88
+ORD-1358,2026-12-26,Apparel,West,4,171.86
+ORD-1359,2026-06-23,Apparel,East,5,43.02
+ORD-1360,2026-10-07,Sports,North,4,88.06
+ORD-1361,2026-04-24,Beauty & Health,South,5,33.13
+ORD-1362,2026-10-15,Sports,South,5,94.22
+ORD-1363,2026-12-08,Electronics,South,1,239.79
+ORD-1364,2026-05-31,Home & Kitchen,West,2,172.55
+ORD-1365,2026-05-07,Sports,West,5,38.18
+ORD-1366,2026-06-04,Electronics,North,5,784.3
+ORD-1367,2026-09-30,Electronics,North,3,313.98
+ORD-1368,2026-04-14,Home & Kitchen,West,2,178.1
+ORD-1369,2026-10-26,Home & Kitchen,North,3,268.22
+ORD-1370,2026-09-03,Beauty & Health,East,2,67.07
+ORD-1371,2026-06-25,Electronics,East,3,562.35
+ORD-1372,2026-02-08,Beauty & Health,West,5,40.95
+ORD-1373,2026-06-19,Electronics,North,5,396.39
+ORD-1374,2026-09-04,Electronics,South,1,675.67
+ORD-1375,2026-01-26,Electronics,East,3,945.14
+ORD-1376,2026-12-21,Beauty & Health,West,4,91.73
+ORD-1377,2026-11-02,Home & Kitchen,North,1,246.79
+ORD-1378,2026-01-13,Apparel,West,3,107.68
+ORD-1379,2026-11-12,Apparel,South,3,102.36
+ORD-1380,2026-11-09,Beauty & Health,East,1,26.74
+ORD-1381,2026-02-05,Apparel,West,5,87.48
+ORD-1382,2026-06-22,Beauty & Health,West,3,91.61
+ORD-1383,2026-01-20,Apparel,West,5,41.04
+ORD-1384,2026-11-17,Apparel,South,1,138.78
+ORD-1385,2026-09-21,Apparel,West,5,44.11
+ORD-1386,2026-05-22,Apparel,South,2,84.3
+ORD-1387,2026-05-23,Home & Kitchen,South,4,60.62
+ORD-1388,2026-04-02,Apparel,South,3,74.04
+ORD-1389,2026-12-20,Electronics,East,4,1009.29
+ORD-1390,2026-11-18,Beauty & Health,East,5,57.79
+ORD-1391,2026-10-15,Apparel,West,3,99.79
+ORD-1392,2026-08-03,Apparel,West,5,115.45
+ORD-1393,2026-12-08,Sports,East,2,277.83
+ORD-1394,2026-02-20,Home & Kitchen,North,1,97.18
+ORD-1395,2026-06-02,Electronics,East,3,451.43
+ORD-1396,2026-07-05,Sports,South,2,54.72
+ORD-1397,2026-03-04,Home & Kitchen,East,2,298.01
+ORD-1398,2026-07-09,Apparel,South,3,131.24
+ORD-1399,2026-05-05,Electronics,West,5,568.16
+ORD-1400,2026-05-30,Beauty & Health,North,2,82.36
+ORD-1401,2026-11-10,Home & Kitchen,West,4,233.62
+ORD-1402,2026-02-27,Apparel,South,2,94.83
+ORD-1403,2026-12-08,Beauty & Health,South,5,29.88
+ORD-1404,2026-11-01,Beauty & Health,South,5,101.82
+ORD-1405,2026-06-29,Electronics,North,4,226.0
+ORD-1406,2026-06-19,Apparel,East,2,119.13
+ORD-1407,2026-11-22,Electronics,West,5,1038.26
+ORD-1408,2026-09-28,Home & Kitchen,West,3,222.82
+ORD-1409,2026-02-23,Electronics,East,1,150.01
+ORD-1410,2026-04-11,Home & Kitchen,West,1,115.33
+ORD-1411,2026-09-21,Beauty & Health,North,1,36.05
+ORD-1412,2026-02-22,Beauty & Health,West,2,43.81
+ORD-1413,2026-03-01,Apparel,South,4,30.52
+ORD-1414,2026-04-18,Beauty & Health,East,5,89.96
+ORD-1415,2026-01-05,Electronics,North,3,579.66
+ORD-1416,2026-04-13,Beauty & Health,East,3,39.44
+ORD-1417,2026-07-15,Electronics,North,2,449.49
+ORD-1418,2026-09-19,Apparel,South,1,73.66
+ORD-1419,2026-12-31,Beauty & Health,East,2,85.12
+ORD-1420,2026-12-16,Electronics,West,4,739.81
+ORD-1421,2026-02-16,Electronics,North,4,883.1
+ORD-1422,2026-12-21,Home & Kitchen,East,5,225.04
+ORD-1423,2026-11-07,Home & Kitchen,West,5,402.19
+ORD-1424,2026-11-04,Home & Kitchen,East,4,351.85
+ORD-1425,2026-05-24,Home & Kitchen,East,4,90.26
+ORD-1426,2026-09-26,Apparel,East,4,131.67
+ORD-1427,2026-05-04,Electronics,North,2,216.58
+ORD-1428,2026-04-16,Apparel,West,4,118.09
+ORD-1429,2026-06-07,Electronics,South,3,435.92
+ORD-1430,2026-05-27,Sports,North,1,196.2
+ORD-1431,2026-05-25,Home & Kitchen,North,4,265.04
+ORD-1432,2026-04-30,Apparel,North,1,116.71
+ORD-1433,2026-11-15,Apparel,South,2,154.98
+ORD-1434,2026-10-02,Sports,West,1,84.41
+ORD-1435,2026-04-02,Electronics,West,2,187.16
+ORD-1436,2026-02-27,Home & Kitchen,West,3,141.79
+ORD-1437,2026-12-12,Apparel,East,2,55.11
+ORD-1438,2026-08-17,Home & Kitchen,East,2,219.16
+ORD-1439,2026-04-27,Electronics,East,5,407.26
+ORD-1440,2026-11-14,Beauty & Health,South,4,125.62
+ORD-1441,2026-10-06,Sports,East,4,149.99
+ORD-1442,2026-05-07,Home & Kitchen,South,3,252.96
+ORD-1443,2026-05-09,Home & Kitchen,West,3,70.12
+ORD-1444,2026-02-27,Sports,East,4,193.09
+ORD-1445,2026-05-02,Home & Kitchen,East,5,279.53
+ORD-1446,2026-01-01,Electronics,North,4,524.26
+ORD-1447,2026-08-27,Home & Kitchen,South,5,195.66
+ORD-1448,2026-10-17,Home & Kitchen,West,3,237.67
+ORD-1449,2026-04-06,Apparel,North,1,40.98
+ORD-1450,2026-05-06,Home & Kitchen,North,3,168.18
+ORD-1451,2026-04-28,Sports,West,3,102.74
+ORD-1452,2026-02-17,Sports,North,2,53.54
+ORD-1453,2026-03-30,Apparel,South,2,64.1
+ORD-1454,2026-08-25,Electronics,South,2,176.58
+ORD-1455,2026-09-29,Sports,East,2,30.03
+ORD-1456,2026-07-08,Beauty & Health,North,5,25.81
+ORD-1457,2026-07-11,Electronics,East,4,919.39
+ORD-1458,2026-03-10,Sports,North,1,132.16
+ORD-1459,2026-10-05,Beauty & Health,South,3,92.27
+ORD-1460,2026-12-15,Apparel,South,5,97.07
+ORD-1461,2026-09-04,Home & Kitchen,South,1,117.63
+ORD-1462,2026-03-17,Apparel,North,5,80.74
+ORD-1463,2026-06-03,Electronics,South,5,484.79
+ORD-1464,2026-05-24,Apparel,North,3,32.68
+ORD-1465,2026-03-27,Beauty & Health,East,4,66.27
+ORD-1466,2026-07-04,Electronics,North,2,299.31
+ORD-1467,2026-10-12,Apparel,East,4,94.35
+ORD-1468,2026-08-08,Apparel,North,3,98.02
+ORD-1469,2026-03-10,Apparel,East,3,38.24
+ORD-1470,2026-02-16,Sports,South,3,36.96
+ORD-1471,2026-04-04,Apparel,East,1,113.69
+ORD-1472,2026-08-26,Apparel,South,4,75.18
+ORD-1473,2026-07-23,Home & Kitchen,South,4,50.41
+ORD-1474,2026-08-06,Apparel,East,5,139.38
+ORD-1475,2026-12-07,Electronics,North,5,226.75
+ORD-1476,2026-02-08,Apparel,North,5,103.4
+ORD-1477,2026-04-10,Electronics,West,3,936.45
+ORD-1478,2026-10-16,Electronics,North,4,318.52
+ORD-1479,2026-09-11,Apparel,West,3,37.07
+ORD-1480,2026-08-10,Apparel,North,1,34.57
+ORD-1481,2026-12-23,Sports,North,5,113.59
+ORD-1482,2026-01-23,Apparel,South,3,32.13
+ORD-1483,2026-09-07,Home & Kitchen,West,3,218.42
+ORD-1484,2026-01-10,Home & Kitchen,North,1,51.51
+ORD-1485,2026-09-03,Electronics,West,2,542.82
+ORD-1486,2026-11-21,Home & Kitchen,South,4,403.81
+ORD-1487,2026-04-10,Electronics,South,2,795.6
+ORD-1488,2026-10-17,Sports,West,5,144.97
+ORD-1489,2026-06-29,Electronics,South,3,374.19
+ORD-1490,2026-08-11,Apparel,East,1,94.87
+ORD-1491,2026-09-07,Electronics,East,1,557.44
+ORD-1492,2026-05-27,Sports,South,4,108.09
+ORD-1493,2026-04-06,Apparel,East,2,35.69
+ORD-1494,2026-09-14,Home & Kitchen,North,4,269.95
+ORD-1495,2026-11-21,Electronics,West,3,665.98
+ORD-1496,2026-01-04,Home & Kitchen,North,4,86.57
+ORD-1497,2026-01-16,Electronics,West,1,425.24
+ORD-1498,2026-10-07,Beauty & Health,South,1,48.13
+ORD-1499,2026-12-02,Electronics,North,5,1089.26
+ORD-1000,2026-04-13,Home & Kitchen,North,5,240.8
+ORD-1001,2026-12-15,Electronics,North,1,1025.82
